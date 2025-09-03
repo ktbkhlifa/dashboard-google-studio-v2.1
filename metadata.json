@@ -1,0 +1,5 @@
+
+{
+  "name": "Supabase Solar Plant Dashboard",
+  "description": "A real-time dashboard that visualizes and simulates solar plant data from a Supabase database for the year 2022, featuring KPIs and various analytical charts."
+}
